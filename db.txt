@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS calculations (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    number1 REAL NOT NULL,
+    operator TEXT NOT NULL,
+    number2 REAL NOT NULL,
+    result REAL NOT NULL,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
