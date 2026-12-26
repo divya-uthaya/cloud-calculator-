@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cloud-calculator",
   "main": "./worker.js",
-  "compatibility_date": "2026-12-22",
+  "compatibility_date": "2026-12-26",
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
